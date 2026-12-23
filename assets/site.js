@@ -11,6 +11,6 @@ if (form) form.addEventListener('submit', e => {
   const d = new FormData(form);
   const text = `Hi Akhil, I'd like a free consultation.\n\nName: ${d.get('name')}\nPhone: ${d.get('phone')}\nEmail: ${d.get('email')}\nMessage: ${d.get('message')}`;
   window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+  (window.dataLayer = window.dataLayer || []).push({ event: 'lead_form_submit' });
   document.getElementById('form-status').classList.remove('hidden');
 });
-  
